@@ -1,5 +1,6 @@
 The default config contains the following values:
-```verbose=true<br/>
+```
+verbose=true<br/>
 portRangeLower=8000<br/>
 portRangeUpper=8080<br/>
 URLincludesPort=true<br/>
