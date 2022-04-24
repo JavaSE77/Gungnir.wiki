@@ -1,0 +1,1 @@
+A key piece of our design components for this project was that records would be stored for later analysis. Normally, this is done using a database. The problem with databases is that they require advanced software to view and modify. We wanted our records to be analyzed by almost anyone with a little bit of excel knowledge. This lead us to use excel
