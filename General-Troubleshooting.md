@@ -1,0 +1,4 @@
+If you are unable to connect to the machine, the first thing you should do is make sure it has power. 
+* If the machine has power, the fan in the case of the microcontroller should be spinning. If it is not spinning, connect power and try again. If the microcontroller needs to be replaced, it can be replaced with any internet-connected microcontroller supporting the PI4J library. 
+* If the microcontroller has power, but the web interface is not responsive, make sure you are using the correct IP address to connect to the machine. See connectivity troubleshooting
+* If you are using the correct IP address and still unable to connect to the web interface, make sure the webserver is starting correctly. If it is not, reinstall the project and try again
