@@ -1,0 +1,3 @@
+All readings are logged to the server for later analysis. You can use your name, nickname, or another username. This will allow you, and others, to be able to determine which throws belong to which user. If you do not set a username, your throws will be attributed to anonymous. If someone else has already set their name as the user, and you do not change it to your name, your throws will be attributed to the last user of the machine. 
+
+Usernames, do not support spaces. Space characters will be replaced with the + sign. 
